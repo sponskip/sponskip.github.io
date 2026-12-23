@@ -5,18 +5,18 @@ Complete each item from the current extension source and the Chrome Web Store De
 ## Account and package
 
 - [ ] Chrome Web Store developer account is enrolled.
-- [ ] `sponskip-v1.0.2.zip` passes `node scripts/validate-package.mjs` before upload.
+- [ ] `sponskip-v1.0.3.zip` passes `node scripts/validate-package.mjs` before upload.
 - [ ] ZIP contains `manifest.json` at its root.
-- [x] Package SHA-256 is recorded: `0345d576d82b5a7905295b0a1e24bd8e6639ebc4682080c00df6b7d4c986daf2`.
+- [x] Package SHA-256 is recorded: `b56048e7f2657ba04bb05cac776415dd066ce2d5cd70e09779f7c284901a273a`.
 
 ## Store listing
 
-- [ ] Short description: `Skip sponsor and self-promotion segments on YouTube.`
+- [ ] Summary (from the manifest): `Jumps past sponsor reads in YouTube videos. Free, no account, no ads.`
 - [ ] Detailed description is copied from `sponskip/sponskip` `docs/STORE-LISTING.md`.
-- [ ] Category: Productivity.
+- [ ] Category: Entertainment.
 - [ ] Language: English (United States).
 - [ ] 128×128 icon uploaded.
-- [ ] Truthful screenshots added: popup with a public SponsorBlock result, options defaults, and privacy page.
+- [ ] Four screenshots, the small tile and the marquee added from `sponskip/sponskip` `docs/store/`.
 - [ ] Support URL: `https://github.com/sponskip/sponskip/issues`.
 - [ ] Privacy policy URL: `https://sponskip.com/privacy.html`.
 
